@@ -1,0 +1,13 @@
+[project]
+name = "plateforme-air"
+version = "0.1.0"
+description = "API de données ouvertes sur la qualité de l'air"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = ["ignore:Using `httpx` with `starlette.testclient`"]
+
+[tool.ruff]
+line-length = 110

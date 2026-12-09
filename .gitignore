@@ -1,0 +1,15 @@
+# environnement virtuel et fichiers produits par Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# secrets et configuration locale
+.env
+
+# fichiers des editeurs et du systeme
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
