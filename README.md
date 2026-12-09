@@ -3,7 +3,7 @@
 API de données de la ville : stations de mesure, mesures de chaque jour et indice de la qualité de l'air.
 Ce dépôt est le projet de session du cours 420-D30-BB, Développement et déploiement de solutions de données.
 
-Équipe : à compléter
+Équipe : Joanes (scaly) et Pharr (pharedox)
 
 ## Lancer l'API sur votre poste
 
