@@ -1,4 +1,5 @@
 # Registre des décisions
+Équipe : TEAM_420-D30-BB_LABS
 
 ## 2026-12-09 — Rôles et responsabilités
 
