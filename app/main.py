@@ -1,5 +1,4 @@
 """API de données ouvertes sur la qualité de l'air."""
-import os
 from fastapi import FastAPI, HTTPException
 
 from app import donnees
