@@ -1,3 +1,4 @@
+[![Intégration continue](https://github.com/scaly/plateforme-air/actions/workflows/ci.yml/badge.svg)](https://github.com/scaly/plateforme-air/actions/workflows/ci.yml)
 # Plateforme de données ouvertes sur la qualité de l'air
 
 API de données de la ville : stations de mesure, mesures de chaque jour et indice de la qualité de l'air.
